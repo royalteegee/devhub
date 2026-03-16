@@ -1,0 +1,127 @@
+/* ── Hero ──────────────────────────────────── */
+.hero {
+  position: relative;
+  padding: calc(var(--nav-h) + 80px) 0 90px;
+  overflow: hidden;
+}
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 70% 60% at 80% 20%, #fde8dc 0%, transparent 70%),
+              radial-gradient(ellipse 50% 50% at 10% 80%, #ddeaf8 0%, transparent 65%);
+  z-index: 0;
+}
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+}
+.hero__eyebrow { margin-bottom: 20px; }
+.hero__title {
+  font-family: var(--ff-display);
+  font-size: clamp(2.8rem, 6vw, 4.6rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin-bottom: 20px;
+}
+.hero__title em {
+  font-style: normal;
+  color: var(--accent);
+}
+.hero__sub {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 480px;
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+.hero__cta { display: flex; gap: 12px; flex-wrap: wrap; }
+
+/* ── Stats band ────────────────────────────── */
+.stats-band {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--card);
+  padding: 28px 0;
+}
+.stats-band__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 16px;
+}
+.stat-value {
+  font-family: var(--ff-display);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1;
+}
+.stat-label {
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ── Featured ──────────────────────────────── */
+.home__featured {
+  padding: 64px 24px;
+}
+.section-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+.section-title {
+  font-family: var(--ff-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+.section-link {
+  font-family: var(--ff-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent);
+  transition: opacity 0.2s;
+}
+.section-link:hover { opacity: 0.75; }
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+/* ── CTA Banner ────────────────────────────── */
+.cta-banner {
+  background: var(--ink);
+  padding: 72px 0;
+}
+.cta-banner__inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.cta-banner h2 {
+  font-family: var(--ff-display);
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 800;
+  color: #fff;
+}
+.cta-banner p { color: #888; font-size: 1rem; }
+
+@media (max-width: 640px) {
+  .stats-band__grid { grid-template-columns: repeat(2, 1fr); }
+}

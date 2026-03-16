@@ -1,0 +1,29 @@
+.notfound {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 60vh;
+  gap: 16px;
+}
+.notfound__code {
+  font-family: var(--ff-display);
+  font-size: clamp(6rem, 15vw, 10rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--border);
+  letter-spacing: -0.04em;
+}
+.notfound__title {
+  font-family: var(--ff-display);
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 700;
+  color: var(--ink);
+}
+.notfound__sub {
+  color: var(--muted);
+  font-size: 0.95rem;
+  max-width: 380px;
+  line-height: 1.6;
+}
